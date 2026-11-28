@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1795795925,
-  "qIndex": 14,
+  "lastDiscover": 1795882908,
+  "qIndex": 3,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -156,7 +156,15 @@
     "UC7QX724vt3YwVnkMwtmdqNA": "auto_rejected",
     "UCsr1QSe6yvNndmE8bYQsarQ": "auto_rejected",
     "UCigytxW2yAeJgtUXVI4olkA": "auto_rejected",
-    "UCwVwRcm7xXBX8tv3ZNvUGvA": "auto_rejected"
+    "UCwVwRcm7xXBX8tv3ZNvUGvA": "auto_rejected",
+    "UCyVImxjqp0JRhk1HZl8Ls1Q": "auto_rejected",
+    "UCWFw5C4SBt8SsyuRCz9DQ8A": "auto_rejected",
+    "UC_EbWsZ4K6makII0T7tDCUg": "auto_rejected",
+    "UCAr5ZekEzCIA9kLhclaWZsg": "auto_rejected",
+    "UCn-PfELaz7SoTP1fpgyojgQ": "auto_rejected",
+    "UC_AcSRRB34zUNRL_mM_BOWg": "auto_rejected",
+    "UCwcfeBJVeviRZ9weQOtCxAg": "auto_rejected",
+    "UCVM5I3RY8oYhvMis_q6lFvw": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1025,6 +1033,90 @@
         "Christian baby bedtime music soothing bible lullabies for kids sleep",
         "Bible songs for babies peaceful christian lullabies for sleep and rest",
         "Nighttime with Jesus soft christian lullabies to calm children’s hearts"
+      ]
+    },
+    "UCC-7t96Wrq1d5lwygxOvufQ": {
+      "id": "UCC-7t96Wrq1d5lwygxOvufQ",
+      "title": "Давай поиграем в игрушки",
+      "lang": "ru",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_mhh2Ivm0YDWGzb3dTuCUlt6CBlHVlZaEMNYuaeDclj4MY=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 9950000,
+      "handle": "user-dj7ig5ht2c",
+      "samples": [
+        "СБОРНИК 1 ЧАС 😀УЧИМ ЦВЕТА ВМЕСТЕ🎈ОБУЧАЮЩЕЕ ВИДЕО ДЛЯ ДЕТЕЙ😃",
+        "ЛОПАЕМ ШАРИКИ🎈🎉",
+        "😀УЧИМ ЦВЕТА ЛОПАЯ ШАРИКИ🎈🎉(Сборник 33 минуты)"
+      ]
+    },
+    "UC5XBkPsVqqCWyX_eJQS2aYg": {
+      "id": "UC5XBkPsVqqCWyX_eJQS2aYg",
+      "title": "KidzPartyPop",
+      "lang": "it",
+      "cat": "music",
+      "thumb": "https://yt3.ggpht.com/IJfnTWj9AR_lubxDDJQo3pNS-MjeEsfYlV_DVZy0j8LgVGBukWE_tx6OEuVGI3BadSOy89iOdlE=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 304000,
+      "handle": "kidzpartypop",
+      "samples": [
+        "Silvio Capeccia - Le piccole cose",
+        "Let's Count to Five",
+        "Time to Sleep"
+      ]
+    },
+    "UCQ9kmp6YXeJHKU1Fhq54Yug": {
+      "id": "UCQ9kmp6YXeJHKU1Fhq54Yug",
+      "title": "KiiYii - детские песенки | Поем и играем вместе ",
+      "lang": "ru",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/Xdg_-PCIsbexYEeGn1p1LxyuZ2QsUzznFFxo-yOHp7TQzHouYCqZCZs4dn7nRdImyQbTSLgv=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 220000,
+      "handle": "kiiyiirussian",
+      "samples": [
+        "Песенка про Чистку Зубов | Сборник | KiiYii на русском | Обучающие мультики и песни для детей",
+        "Джек и Джил | KiiYii на русском | Обучающие мультики и песни для детей",
+        "5 Маленьких Обезьянок | Сборник | KiiYii на русском | Обучающие мультики и песни для детей"
+      ]
+    },
+    "UCm-AQ3wI8BDRCOQ4atxd35w": {
+      "id": "UCm-AQ3wI8BDRCOQ4atxd35w",
+      "title": "Lily and Bunny - Nursery Rhymes",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/tDgReFIsgJoaDibfhgfckGzSH3C7n4ac9jB8WMehreMWW6uaHMTalEvdor8RKyMhi_BvAlhW3Q=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 42300,
+      "handle": "lilyandbunny",
+      "samples": [
+        "10 Little Dinosaurs | Learn Numbers 1 - 10 with Lily and Bunny | Kids Songs",
+        "The Seasons Song | Learn Four Seasons | Lily and Bunny Nursery Rhymes",
+        "The Letter F | Learn the Alphabet with Lily and Bunny"
+      ]
+    },
+    "UClD3BIp6zgnWDrxRxHJsdxQ": {
+      "id": "UClD3BIp6zgnWDrxRxHJsdxQ",
+      "title": "Rusneuro",
+      "lang": "ru",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/asP425k9gZU2FtCCyDtwv21RMJWTL7QMtPOYc4SN5JVXmlD_9miqFgiW-PdZgqYJf52ndPs3pQ=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 22900,
+      "handle": "rusneuro",
+      "samples": [
+        "Морозко ❄️ | Русская народная зимняя сказка ⛄  | Мультфильм для детей",
+        "Учим буквы👀  Буква Ж!🪲",
+        "Снегурочка ❄️ Добрая зимняя сказка с песнями | Мультик про зиму для детей"
+      ]
+    },
+    "UCjjdF_9LEz_0XVVxp1xStNg": {
+      "id": "UCjjdF_9LEz_0XVVxp1xStNg",
+      "title": "Milo and Poko - Nursery Rhyme",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/vXu_TZSktJPOYaYgPjjIs2kOm13DIDpG8aMprG4gdElKEJrFMbqmGhQuCC_TaP9Ogc_aOqLGBw=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 15200,
+      "handle": "miloandpoko",
+      "samples": [
+        "Fun Kids Songs Compilations | Nursery Rhymes for Toddlers, Babies and Kids",
+        "Kids Songs & Nursery Rhymes for Toddlers",
+        "Kids Nursery Rhymes & Baby Songs |Funny Cartoons, ABC Learning & Preschool Songs for Kids & Toddlers"
       ]
     }
   },
