@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1795882908,
-  "qIndex": 3,
+  "lastDiscover": 1795981926,
+  "qIndex": 7,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -164,7 +164,11 @@
     "UCn-PfELaz7SoTP1fpgyojgQ": "auto_rejected",
     "UC_AcSRRB34zUNRL_mM_BOWg": "auto_rejected",
     "UCwcfeBJVeviRZ9weQOtCxAg": "auto_rejected",
-    "UCVM5I3RY8oYhvMis_q6lFvw": "auto_rejected"
+    "UCVM5I3RY8oYhvMis_q6lFvw": "auto_rejected",
+    "UCkLDtrl0DUDaMMxVpn5IdcA": "auto_rejected",
+    "UCDlDnw35EnYOlfphWbEF0OA": "auto_rejected",
+    "UCm5soEFTivPPG4BhfQzY1SA": "auto_rejected",
+    "UC6ScQ4S-5XY_xcx-YeNc_rA": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1117,6 +1121,90 @@
         "Fun Kids Songs Compilations | Nursery Rhymes for Toddlers, Babies and Kids",
         "Kids Songs & Nursery Rhymes for Toddlers",
         "Kids Nursery Rhymes & Baby Songs |Funny Cartoons, ABC Learning & Preschool Songs for Kids & Toddlers"
+      ]
+    },
+    "UC2UhuvjTIrR0Ck2KrkvRcuA": {
+      "id": "UC2UhuvjTIrR0Ck2KrkvRcuA",
+      "title": "Ben and Holly’s Little Kingdom – Official Channel",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/nXh2o9FlGcQ3lrkprFS5t6J2Nqfx3ptd2pqg2aly4h9LVyfNce5YbPghVzwVG60bR9EmyW9fvg=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 4920000,
+      "handle": "benandhollyofficial",
+      "samples": [
+        "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
+        "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
+        "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨"
+      ]
+    },
+    "UCFqXJPmt_-9FBS2_cwQ07TQ": {
+      "id": "UCFqXJPmt_-9FBS2_cwQ07TQ",
+      "title": "Rano Chidiya story Tv",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/sx7PdWBp0f7IIlRTjTPs80Ds9g_fqIr9RlxeHGMADfeeuZUkR7kVwD2aooxd648cFIU0Hnye1kI=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 118000,
+      "handle": "ranochidiyastorytv01",
+      "samples": [
+        "ठंड में चिड़िया का मटका हीटर | ranu chidiya new episode Achi Cartoon Dekhao #cartoon #kidsvideo",
+        "कड़ाके की सर्दी में चिड़िया की शादी |ranu chidiya new episode Chidiyacartoon #emotionalstory #cartoon",
+        "सौतेली माँ और चिड़िया के बच्चे की कहानी | chidiya ki kahani | Tuni cartoon @ranochidiyastorytv01"
+      ]
+    },
+    "UCljdU-BwqNAevkGqi4jhnlQ": {
+      "id": "UCljdU-BwqNAevkGqi4jhnlQ",
+      "title": "Kids ABCD School ",
+      "lang": "en",
+      "cat": "english",
+      "thumb": "https://yt3.ggpht.com/Jfq5sI_SVC4F1uHakdmf7wztlmWDp2kA1M0Ekk6NOQXSidmefc2eT8hXaQ9YcTZR0zXhQmPC=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 109000,
+      "handle": "kidsabcdschool",
+      "samples": [
+        "ABC Phonics Song | A is for Apple | ABC Song for Kids | Alphabet Song | Nursery Rhymes | Baby Song",
+        "Insects Alphabet Song | Insects ABC Song | Phonics for Kids | Alphabet Letters",
+        "ABC Song for Kids | A to Z Alphabet & Phonics | A is For Apple | Learn Letters with Fun Video"
+      ]
+    },
+    "UCyvOQgfR8B0INhH2CLY5xWg": {
+      "id": "UCyvOQgfR8B0INhH2CLY5xWg",
+      "title": "barbaramilne",
+      "lang": "en",
+      "cat": "english",
+      "thumb": "https://yt3.ggpht.com/yMtvAp6D8D5OiGhDiv9mhUT7xGx29yp8EWJ8xm9z3JBO7o2OEw-mHkE4eq6p7oyso8yWnXDnFQ=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 50100,
+      "handle": "barbaramilne",
+      "samples": [
+        "What Color Do You See? | Learn Colors Song for Kids - Barbara Milne",
+        "Letter D (Apple apple Aaa) from SOUNDS LIKE LEARNING ALBUM - Barbara Milne - Barbara Milne",
+        "Letter C (Apple apple Aaa) from SOUNDS LIKE LEARNING ALBUM - Barbara Milne - Barbara Milne"
+      ]
+    },
+    "UCKaF3j55qluwRiQetZTYWOg": {
+      "id": "UCKaF3j55qluwRiQetZTYWOg",
+      "title": "⁠FunToon Junction",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/IQ3QkudrRGVZnlVy-Al4Are5WBAjgN1D1JZOWDGPkg3NcxQW5S69lDGmd2-DcRCVWmw_vZI-8g=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 40400,
+      "handle": "funtoonjunction-x1v",
+      "samples": [
+        "Hunny Bunny बने चाट वाले पानी पुरी! | Hunny Bunny Jholmaal Cartoons for kids Hindi बच्चो की कहानियां",
+        "Hunny Bunny ने मैदान में खेला गिल्ली-डंडा | Hunny Bunny Jholmaal Cartoons for kids Hindi",
+        "Hunny Bunny बने चोर! | Hunny Bunny Jholmaal Cartoons for kids Hindi | बच्चो की कहानियां"
+      ]
+    },
+    "UCVwza-Klu19M4l76QP5IiXg": {
+      "id": "UCVwza-Klu19M4l76QP5IiXg",
+      "title": "WildBrain Banana Jungle",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/Sanbu5Gs9s1bi39qa6zKWfkyJI9udk7ZoIs3c24jx9vFpUq7tgRWTRby6kw7dXp2q3HpxTZW9qE=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 36400,
+      "handle": "wildbrainbananajungle",
+      "samples": [
+        "Babysitting Chaos! 🥚 - Jungle Beat | Kids Cartoons | WildBrain Banana Jungle",
+        "Twirlywoos - Funny Shoelace Mix-Up! 👟 | Kids Cartoons | WildBrain Banana Jungle",
+        "Twirlywoos - Silly Shoelace Trick! 👟 | Kids Cartoons | WildBrain Banana Jungle"
       ]
     }
   },
