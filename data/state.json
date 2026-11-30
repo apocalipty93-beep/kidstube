@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1795981926,
-  "qIndex": 7,
+  "lastDiscover": 1796081965,
+  "qIndex": 11,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -1205,6 +1205,48 @@
         "Babysitting Chaos! 🥚 - Jungle Beat | Kids Cartoons | WildBrain Banana Jungle",
         "Twirlywoos - Funny Shoelace Mix-Up! 👟 | Kids Cartoons | WildBrain Banana Jungle",
         "Twirlywoos - Silly Shoelace Trick! 👟 | Kids Cartoons | WildBrain Banana Jungle"
+      ]
+    },
+    "UCj_g3TZCVGxe9ulchIh5wYw": {
+      "id": "UCj_g3TZCVGxe9ulchIh5wYw",
+      "title": "Atrin and Soren with Nikan",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/pb9T5X9HycYnTMLcSustzd0Qfh7KHLBQKRzMDaLJu27BwbU0LQ6x7-YJP9FXxtoIS2dGcmdE-Q=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 368000,
+      "handle": "atrinandsoren",
+      "samples": [
+        "ABC Animals for kids & Toddlers |Educational videos | Fun Learning Video for Kids by Soren and Nikan",
+        "Educational Sea Animals for Kids|Ocean Animals in the House | Soren & Nikan's Magical Bath Adventure",
+        "ABC Animals for Kids| Animals start with F sound | Educational animal video for kids and toddlers"
+      ]
+    },
+    "UCSqcP-yLLUKLY_gDvxWQH7Q": {
+      "id": "UCSqcP-yLLUKLY_gDvxWQH7Q",
+      "title": "ЛаЛаЛуна - Умный Канал Для Детей",
+      "lang": "ru",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/6POCEIAcsTynD_WODWzVUZHfjj2K0MWSCyUSWogP27Fe3cihZupEe75qyFyzj3gvMuobJHzaGQ=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 136000,
+      "handle": "lalalunaru",
+      "samples": [
+        "Большой Сборник - Запуск Речи, Уроки, Счёт, Цвета, Звукоподражание #детям #мультик #развивашки",
+        "Запуск Речи и Логоритмика для Детей #лалалуна",
+        "Мышка И Мышата! Танцуют Все Малыши! Логоритмика Для Малышей | Запуск Речи #развитиеречи"
+      ]
+    },
+    "UCYKqvUMk_1H2y1BufYvtbcQ": {
+      "id": "UCYKqvUMk_1H2y1BufYvtbcQ",
+      "title": "Fun Playhouse Kids",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/Divy-T3kunrLJ68amlxSGSwcrrEpWVCpEhwp2wzybZf0msSbfKAm1reW9WRet8KjBUjD4B1gxUo=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 29800,
+      "handle": "funplayhouse88",
+      "samples": [
+        "Learn Colors, Numbers and Shapes with Surprise Foam Eggs | Preschool Toddler Learning Video",
+        "Learn Colors and ABC with Surprise Foam Crayons | Preschool Toddler Learning Video",
+        "Learn Colors and Shapes with Surprise Foam Ice Cream Cups | Preschool Toddler Learning Video"
       ]
     }
   },
