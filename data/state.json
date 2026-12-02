@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796081965,
-  "qIndex": 11,
+  "lastDiscover": 1796208548,
+  "qIndex": 0,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -1247,6 +1247,34 @@
         "Learn Colors, Numbers and Shapes with Surprise Foam Eggs | Preschool Toddler Learning Video",
         "Learn Colors and ABC with Surprise Foam Crayons | Preschool Toddler Learning Video",
         "Learn Colors and Shapes with Surprise Foam Ice Cream Cups | Preschool Toddler Learning Video"
+      ]
+    },
+    "UC2bXNE3uKJfGcISoTG97K8w": {
+      "id": "UC2bXNE3uKJfGcISoTG97K8w",
+      "title": "Музыкальная Площадь",
+      "lang": "ru",
+      "cat": "music",
+      "thumb": "https://yt3.ggpht.com/FmrDwf0cuoOlNtOjtNbTvowpF4dt8GStb7dpFZB2MvbVd7Op0k0AqELJooK9w3-VNz5WNh2-fw=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 28900,
+      "handle": "музыкальнаяплощадь",
+      "samples": [
+        "МЫ НОГАМИ ТОП ТОП ТОП 👧 Веселая Мульт Песенка ☺ Песни Для Детей ☺ Новые детские хиты Lied für Kinder",
+        "🍬🎶 60 МИНУТ БЕЗ ОСТАНОВКИМУЛЬТ-ПЕСЕНКА ДЛЯ ДЕТЕЙ ☺  Весёлая детская песенка-марш ♫☺ Lied für Kinder",
+        "ЗАЮШКИНА ИЗБУШКА 🐰🦊 Лучшие музыкальные мультики ☺ Весёлая детская песенка-марш ♫☺ Lied für Kinder"
+      ]
+    },
+    "UC2kOjd_1jY1O2cRKlojhU8w": {
+      "id": "UC2kOjd_1jY1O2cRKlojhU8w",
+      "title": "ДО-РЕ-МИшка",
+      "lang": "ru",
+      "cat": "music",
+      "thumb": "https://yt3.ggpht.com/wLAZIMDF1jFe-HNt1H42bDgQZczHH2m0cKnL3vnNWc9cyXwZlmyyMRV3_Qirp419hC3LTlFj=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 13400,
+      "handle": "доремишка-25",
+      "samples": [
+        "ВЕСЁЛЫЙ ПАРОВОЗИК  для малышей",
+        "Котик Антошка умывается",
+        "ЧИСТИМ ЗУБКИ 🪥 | Антошка умывается | Весёлая песенка для детей"
       ]
     }
   },
