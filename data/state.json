@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796208548,
-  "qIndex": 0,
+  "lastDiscover": 1796302646,
+  "qIndex": 4,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -168,7 +168,21 @@
     "UCkLDtrl0DUDaMMxVpn5IdcA": "auto_rejected",
     "UCDlDnw35EnYOlfphWbEF0OA": "auto_rejected",
     "UCm5soEFTivPPG4BhfQzY1SA": "auto_rejected",
-    "UC6ScQ4S-5XY_xcx-YeNc_rA": "auto_rejected"
+    "UC6ScQ4S-5XY_xcx-YeNc_rA": "auto_rejected",
+    "UCdvDoI3h9z-_f48NB5Ha0-w": "auto_rejected",
+    "UC_ja4FXMHxUiz8aR9Kcy62w": "auto_rejected",
+    "UCSLZXHSv1aQDNeLN3GX6bew": "auto_rejected",
+    "UCCzbTHj21n7eyNOiY9u_uEw": "auto_rejected",
+    "UC-9vOK647oM3wAaQCDj6g6Q": "auto_rejected",
+    "UC4jDL7hXCK2rBsNRpRVO11Q": "auto_rejected",
+    "UCX9oTVxKUKkV28fgtdqT4dw": "auto_rejected",
+    "UC_dnm6fGuXoKXztFSjSEq3A": "auto_rejected",
+    "UCqeFQjlvjEvGTC4XSMi2XPw": "auto_rejected",
+    "UC46223nBjO0oNBh0wfGHKbQ": "auto_rejected",
+    "UCa2dbKW3RA156AOL4R3GJ0g": "auto_rejected",
+    "UCkAuJmQpQ-e7quZQixLAuqg": "auto_rejected",
+    "UCGl-oOKrJqwWnI4srbe5RAQ": "auto_rejected",
+    "UC2MXyugYJbGCpMQIp9ldJZQ": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1275,6 +1289,48 @@
         "ВЕСЁЛЫЙ ПАРОВОЗИК  для малышей",
         "Котик Антошка умывается",
         "ЧИСТИМ ЗУБКИ 🪥 | Антошка умывается | Весёлая песенка для детей"
+      ]
+    },
+    "UCu9MYfF0vosVcK38oNnnJxw": {
+      "id": "UCu9MYfF0vosVcK38oNnnJxw",
+      "title": "Farmees - Nursery Rhymes And Kids Songs",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/clUtFtih78DCVxZbicfnfq44dJhFEDnoDWwMg_ubBTyaqwUzs2zufuVrWn-B3NeZKGvY_Zq81Dg=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 9860000,
+      "handle": "farmees",
+      "samples": [
+        "Deck the Halls #shorts #viralvideo #kidsmusic #cartoon #explore #christmas",
+        "Christmas Kaboochi Dance Party | Kids Songs and Carols for Babies",
+        "Miss Polly Had a Dolly #Shorts #MissPolly #NurseryRhymes #Christmas #Farmees"
+      ]
+    },
+    "UCdSaNPMpj-Vi_SF6_MAFpSw": {
+      "id": "UCdSaNPMpj-Vi_SF6_MAFpSw",
+      "title": "Три Кота: Мультфильмы для детей",
+      "lang": "ru",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/5b4bbS6v47aUyZHp0HwnnQQnYtHasCUDJuTcMI23fkK-E9TNIl9vEw8UM38HLAfh46jmWQ3B=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 2450000,
+      "handle": "3-kota",
+      "samples": [
+        "Три Кота | Сборник лучших серий | Мультфильмы для детей",
+        "Три Кота | Китайская песенка🎵 Клип🎤 | Песни для детей 👶",
+        "Три Кота | Сборник забавных серий | Мультфильмы для детей😃"
+      ]
+    },
+    "UCcKg6zVotEaQAIIxAyLS8Kw": {
+      "id": "UCcKg6zVotEaQAIIxAyLS8Kw",
+      "title": "Мультоша ТВ",
+      "lang": "ru",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/c74Dj2T5mJ2GQYt-g9xnldJvA28gLkkonA9rKWygKGqoC4l8A3Jf15U_jo3rVoLayge2XquE=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 403000,
+      "handle": "multosha",
+      "samples": [
+        "Все Мультики Мультоша ТВ за 10 Лет. Машинки и Динозавры | Сборник для детей",
+        "Мультик про пожарную машину",
+        "Как нарисовать самолет. Мультик для малышей"
       ]
     }
   },
