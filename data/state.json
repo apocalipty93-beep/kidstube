@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796302646,
-  "qIndex": 4,
+  "lastDiscover": 1796403716,
+  "qIndex": 8,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -182,7 +182,10 @@
     "UCa2dbKW3RA156AOL4R3GJ0g": "auto_rejected",
     "UCkAuJmQpQ-e7quZQixLAuqg": "auto_rejected",
     "UCGl-oOKrJqwWnI4srbe5RAQ": "auto_rejected",
-    "UC2MXyugYJbGCpMQIp9ldJZQ": "auto_rejected"
+    "UC2MXyugYJbGCpMQIp9ldJZQ": "auto_rejected",
+    "UC1-GsryWhY_JuTRtf-NOo5w": "auto_rejected",
+    "UCBnZ16ahKA2DZ_T5W0FPUXg": "auto_rejected",
+    "UCWp0Vb8p3m1lJdNcX5sP4XQ": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1331,6 +1334,20 @@
         "Все Мультики Мультоша ТВ за 10 Лет. Машинки и Динозавры | Сборник для детей",
         "Мультик про пожарную машину",
         "Как нарисовать самолет. Мультик для малышей"
+      ]
+    },
+    "UCBKY9k6NkPEOHFO2f6-y2Mw": {
+      "id": "UCBKY9k6NkPEOHFO2f6-y2Mw",
+      "title": "Go Hairy Phonics",
+      "lang": "en",
+      "cat": "english",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_nN17j7zgvMCfEGLHN2pU5lKVNmA5H1b9_d6El_T3sY7A=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 25300,
+      "handle": "gohairy",
+      "samples": [
+        "Hairy Reading",
+        "Tricky Words: For Four | How to remember the difference",
+        "Tricky Words: School"
       ]
     }
   },
