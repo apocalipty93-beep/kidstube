@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796403716,
-  "qIndex": 8,
+  "lastDiscover": 1796478665,
+  "qIndex": 12,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -185,7 +185,11 @@
     "UC2MXyugYJbGCpMQIp9ldJZQ": "auto_rejected",
     "UC1-GsryWhY_JuTRtf-NOo5w": "auto_rejected",
     "UCBnZ16ahKA2DZ_T5W0FPUXg": "auto_rejected",
-    "UCWp0Vb8p3m1lJdNcX5sP4XQ": "auto_rejected"
+    "UCWp0Vb8p3m1lJdNcX5sP4XQ": "auto_rejected",
+    "UCXRPWm72nrs5sK7fNTSXZrw": "auto_rejected",
+    "UCOXkrXRpNfUu6mypF7NZxnA": "auto_rejected",
+    "UCm9WrVWVb0HiPIqU7UzyvMw": "auto_rejected",
+    "UCOYQrHB503Pkm_Id-feG2lA": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1348,6 +1352,90 @@
         "Hairy Reading",
         "Tricky Words: For Four | How to remember the difference",
         "Tricky Words: School"
+      ]
+    },
+    "UCjVkjd2VWCWO-9DHRQER3Yg": {
+      "id": "UCjVkjd2VWCWO-9DHRQER3Yg",
+      "title": "KidsCamp Nursery Rhymes & Learning Videos for Kids",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/x-AsE0Yp4bw34lhlyW3Wz8qzgNHRQR3ZlBPvi1vvGZ685A4WXmfLS5JMz6i3OxtMsYugZSNVuw=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 7550000,
+      "handle": "kidscamp",
+      "samples": [
+        "🎅🎒 Where Is Santa's Bag?! 🔍 #shorts #christmas #holidays",
+        "🎄 A Very Merry Christmas | Christmas Songs for Kids | KidsCamp",
+        "🎄 Christmas Finger Family Song! 🎅 #shorts #christmas #fingerfamily"
+      ]
+    },
+    "UCPGszP72q2M6s9UYYp_hZhw": {
+      "id": "UCPGszP72q2M6s9UYYp_hZhw",
+      "title": "DadaZnay",
+      "lang": "ru",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_lxseXbQWJel-1-TMgpuG1D-XZflaM2JvFz_ueWLqKb000=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 4010000,
+      "handle": "dadaznayru",
+      "samples": [
+        "Учим букву W|Учим английский алфавит|Орфографические слова начинающиеся с буквы W|ABC",
+        "Учим цвета с Play Doh и Шариковым Пластилином | Веселое видео |Яйца Сюрпризы | Цвета для детей",
+        "Учим букву V|Учим английский алфавит|Орфографические слова начинающиеся с буквы V|ABC"
+      ]
+    },
+    "UC9ldJzDyA_k1uDqKD6saAjA": {
+      "id": "UC9ldJzDyA_k1uDqKD6saAjA",
+      "title": "ChupiChapa",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/AR6fQ4AOXuoZBLeIxYs1aWVTfEDkjwkOUlnoLnZgoNJoQEqFbIqxL38lGiJDjWxzGjH6VKY-sw=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 1920000,
+      "handle": "chupichapa1",
+      "samples": [
+        "Discover 10 Dinosaurs! 🦖🥚 Exciting Egg Adventure",
+        "Christmas with Dinosaurs! 🦕🎄 Colorful Painting & Decorations",
+        "Discovering Animals with Chupi! 🐾🌈"
+      ]
+    },
+    "UCvgCJTPtzf3iCngtMrhpehg": {
+      "id": "UCvgCJTPtzf3iCngtMrhpehg",
+      "title": "Tino - Toys & Toddlers",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_nJBLCYnpTTqKXgrFRhOMBzu64-mGFa2UtjGBz3j-invA=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 1000000,
+      "handle": "tinotoystoddlers",
+      "samples": [
+        "🎵😴 Are You Sleeping, Brother John? – Fun Story & Song! #animation #cartoon #animals #colors",
+        "🛁🎵 Bath Nursery Rhymes – Super Song For Toddlers#animation #cartoon #animals #colors #shapes",
+        "🍭🎵 Johny Johny Yes Papa – Cool Song & Dance for Kids! | Subscribe to Tino#animation #cartoon"
+      ]
+    },
+    "UC-5E0ZHSkN6hExW4rDCY4vw": {
+      "id": "UC-5E0ZHSkN6hExW4rDCY4vw",
+      "title": "Rob The Robot",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/O4YrLVoKvBUq7RNvHMEVo0k0jg6yvZ7aRXAj9VaDnm9teaC4FYdV0NZbDEuT-6Vexh5Rqcaj=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 660000,
+      "handle": "rob-the-robot",
+      "samples": [
+        "Search of the Missing Lightbulb! 💡 | Rob The Robot | Preschool Learning",
+        "That's Exactly What A Copycat Woud Say 🤔#robtherobot",
+        "Who Can Build The Best Tower? | Rob The Robot | Preschool Learning"
+      ]
+    },
+    "UCNkihrYkWi4sTPVytareVvQ": {
+      "id": "UCNkihrYkWi4sTPVytareVvQ",
+      "title": "ClickClack",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/vk0GK_67C25tcjj8Fk8W0u0fdnTBtWMhxWQ5upAGauULL0YPV9-j5d4DDfZuvEtyZlXo4Q6M3g=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 125000,
+      "handle": "clickclackchannel",
+      "samples": [
+        "Learn About Construction Vehicles, ABCs, Numbers & Animals | 1 Hour of Educational Videos",
+        "ABC Song with Letters | Learn the Alphabet A–Z!",
+        "Numberblocks Surprise Eggs! Learn Numbers, Counting 1–10, Colors & Shapes for Kids"
       ]
     }
   },
