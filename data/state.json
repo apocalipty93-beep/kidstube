@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796554499,
-  "qIndex": 1,
+  "lastDiscover": 1796636566,
+  "qIndex": 5,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -191,7 +191,21 @@
     "UCm9WrVWVb0HiPIqU7UzyvMw": "auto_rejected",
     "UCOYQrHB503Pkm_Id-feG2lA": "auto_rejected",
     "UCsklwaoSWVr87jTQi-b4fvg": "auto_rejected",
-    "UCQGmhV7QZC9wDPZgNz3fRKg": "auto_rejected"
+    "UCQGmhV7QZC9wDPZgNz3fRKg": "auto_rejected",
+    "UC5bu8u8Dgt0r0AYHcgK4ULw": "auto_rejected",
+    "UCXd18rRK0fsdwOJl2FJEbpw": "auto_rejected",
+    "UCTOVA8c7Z3G7bOPldvPZnxg": "auto_rejected",
+    "UCKZ97BK3Ored521zYeAlxXw": "auto_rejected",
+    "UC7dfrJ3c8UqJpiVQi181TAg": "auto_rejected",
+    "UCCSiqfr3mJAY12NEFdfIK7g": "auto_rejected",
+    "UCm_V8RAkryMNbTdS6Fhir7Q": "auto_rejected",
+    "UCnI6lbdEEzhieYvegidtEVw": "auto_rejected",
+    "UCLKgoTv6TByejJSNPjCiztw": "auto_rejected",
+    "UCt_Fo6kbiX1bemr24SkRJXg": "auto_rejected",
+    "UC8yrO2q_BwX4wS5vgMoVheA": "auto_rejected",
+    "UCW6BA6H0rr_619o1C6kNviA": "auto_rejected",
+    "UCt4t0afWBF-YWqEY0B8DMUQ": "auto_rejected",
+    "UCbxK6jzYms1iMkU9Kwvl0sA": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1452,6 +1466,48 @@
         "Золушка. Тайна трех желаний. Тизер 15 сек.",
         "Золушка. Тайна трёх желаний (2026) - Трейлер",
         "Мультики для детей / Паровозик Тишка / Все серии подряд / Сборник 403"
+      ]
+    },
+    "UCiBigY9XM-HaOxUc269ympg": {
+      "id": "UCiBigY9XM-HaOxUc269ympg",
+      "title": "Green Gold TV - Official Channel",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/xoLuFNh-ghmzHMDKaRs4k4EUl2KPF2eKOMfL854yARi9qLtszlYB-BbCp32-Oa7JmeCoGJpwpw=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 22200000,
+      "handle": "greengoldtv",
+      "samples": [
+        "जंगल में भेड़िया मानव का रहस्य # #chhotabheem #trending",
+        "RECAP: Chhota Bheem's Mother and The Land of No Return, Part 1 | Latest Movies for Kids | Cartoons",
+        "Chhota Bheem & Mighty Little Bheem - Countdown Begins | New Year Surprise | Cartoons for Kids"
+      ]
+    },
+    "UCmNXOZSmupdTVVcVCQeEw0g": {
+      "id": "UCmNXOZSmupdTVVcVCQeEw0g",
+      "title": "Котёнок Кнопа и его друзья | Мультфильмы для детей",
+      "lang": "ru",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/0uKt-ysV8eoPnIsGmaLrTAiGsTrCwLsCjk5PB44n2Xdn4jUjM54DJSLGHTtx07KoMNVbm3EN=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 531000,
+      "handle": "kotenok_knopa",
+      "samples": [
+        "Какое такое сегодня случится?",
+        "От аниматика до готового мультфильма! Как оживает Котёнок Кнопа?",
+        "Котенок Кнопа и друзья: Самые добрые мультфильмы для детей!"
+      ]
+    },
+    "UCL55GKZmn5Dj1JDPM8j0XqQ": {
+      "id": "UCL55GKZmn5Dj1JDPM8j0XqQ",
+      "title": "Chip and Potato - WildBrain",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/0kSsFuLOeQD1cLrypt3Dss6haDdykhcmjeh9B02q7YQ08t6tegsECYlFf8pOTGOMCAKrMmOL0Q=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 435000,
+      "handle": "chipandpotato",
+      "samples": [
+        "Sneaky Secret | Chip and Potato - WildBrain | Cartoons For Kids | Watch More on Netflix",
+        "Baking Buddy | Chip and Potato - WildBrain | Cartoons For Kids | Watch More on Netflix",
+        "Big Pool Splash Surprise! | Chip and Potato - WildBrain | Cartoons For Kids | Watch More on Netflix"
       ]
     }
   },
