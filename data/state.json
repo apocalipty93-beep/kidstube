@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796636566,
-  "qIndex": 5,
+  "lastDiscover": 1796717960,
+  "qIndex": 9,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -1508,6 +1508,34 @@
         "Sneaky Secret | Chip and Potato - WildBrain | Cartoons For Kids | Watch More on Netflix",
         "Baking Buddy | Chip and Potato - WildBrain | Cartoons For Kids | Watch More on Netflix",
         "Big Pool Splash Surprise! | Chip and Potato - WildBrain | Cartoons For Kids | Watch More on Netflix"
+      ]
+    },
+    "UCfPyVJEBD7Di1YYjTdS2v8g": {
+      "id": "UCfPyVJEBD7Di1YYjTdS2v8g",
+      "title": "Homeschool Pop",
+      "lang": "en",
+      "cat": "english",
+      "thumb": "https://yt3.ggpht.com/yENC7nbCi2IqwCeDy8T7Kzpcubxt-iz_yR69dlKGXvwufaEJIbk7iYYseVAqMAAoLNrs4hjR=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 1780000,
+      "handle": "homeschoolpop",
+      "samples": [
+        "When Will Winter Begin?",
+        "My Favorite Thanksgiving Side Dish Is…",
+        "Inches, Feet, and Yards for Kids | Standard Measurements Lesson"
+      ]
+    },
+    "UC2z60-DjQ1n7sIbVUqpfNxg": {
+      "id": "UC2z60-DjQ1n7sIbVUqpfNxg",
+      "title": "ABC Junior Junction",
+      "lang": "en",
+      "cat": "english",
+      "thumb": "https://yt3.ggpht.com/g4WitgWD3sQRLKpqq93UCe_GmupZPLFsG_MJQknmUBr6A7g6lg0mZ0x0y4iCGS3hacNWOJQ=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 170000,
+      "handle": "abcjuniorjunction27",
+      "samples": [
+        "ABC Kid's Song / A for Apple / ABCs Nursery Rhymes / Phonics Song / Kiddos Study Zone / Toddler Song",
+        "ABC Kid's Song / Phonics Song / A for Apple / ABCs Nursery Rhymes / Toddler Song / ABC Alphabet Song",
+        "ABC Phonics Song / A for Apple / Toddler Song / ABCs Nursery Rhymes / Kiddos Study Zone / Tiny Tots"
       ]
     }
   },
