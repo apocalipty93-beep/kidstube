@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1796717960,
-  "qIndex": 9,
+  "lastDiscover": 1796792414,
+  "qIndex": 13,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -205,7 +205,9 @@
     "UC8yrO2q_BwX4wS5vgMoVheA": "auto_rejected",
     "UCW6BA6H0rr_619o1C6kNviA": "auto_rejected",
     "UCt4t0afWBF-YWqEY0B8DMUQ": "auto_rejected",
-    "UCbxK6jzYms1iMkU9Kwvl0sA": "auto_rejected"
+    "UCbxK6jzYms1iMkU9Kwvl0sA": "auto_rejected",
+    "UCW_NaMLBvcLcOl0WCxbhMww": "auto_rejected",
+    "UCA8VKEdQXfyPRfBeYgloKNA": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1536,6 +1538,34 @@
         "ABC Kid's Song / A for Apple / ABCs Nursery Rhymes / Phonics Song / Kiddos Study Zone / Toddler Song",
         "ABC Kid's Song / Phonics Song / A for Apple / ABCs Nursery Rhymes / Toddler Song / ABC Alphabet Song",
         "ABC Phonics Song / A for Apple / Toddler Song / ABCs Nursery Rhymes / Kiddos Study Zone / Tiny Tots"
+      ]
+    },
+    "UCrNnk0wFBnCS1awGjq_ijGQ": {
+      "id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "title": "PBS KIDS",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/ZBcGbfxSEOigEe07nPd5AsSrYRO9NLqyxBZ1rGLtFC4Fr6eUqoL5D97U_aHLN4wO-p66Q7sO0g=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 3840000,
+      "handle": "pbskids",
+      "samples": [
+        "Top Hanukkah Moments! 🕎✨ | PBS KIDS #Shorts",
+        "Work It Out Wombats! FULL EPISODE | Hanukkah and the Snowy Day / The Fishmans' Menorah 🕎 | PBS KIDS",
+        "Learn About Nylan, the Voice of Malik from Work It Out Wombats! 🎤✨ | PBS KIDS #Shorts"
+      ]
+    },
+    "UCk5faaiX67eKJXKId939_Tg": {
+      "id": "UCk5faaiX67eKJXKId939_Tg",
+      "title": "Snuggle Songs",
+      "lang": "en",
+      "cat": "music",
+      "thumb": "https://yt3.ggpht.com/2Skk-cwWxS1yZcOMD0VXqIEv-WD2D0lG4zhmjSsFsbby_niiEWR5chb_rhPO45H-hVEJBuZC6Q=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 28000,
+      "handle": "snugglesongskids",
+      "samples": [
+        "🌟 Twinkle Twinkle Star ⭐ Baby Lullaby Song Music | Peaceful Soothing Songs for Kids Bedtime Hours 💤",
+        "⭐ Twinkle Twinkle Twinkle Star ⭐ Nursery Lullaby Babies | Relaxing Sleep Music for Kids Sweet Dreams",
+        "🌙 Twinkle Twinkle Twinkle Star Lullaby ⭐ Baby Sleep | Peaceful Bedtime Songs for Kids Night Time 😴"
       ]
     }
   },
