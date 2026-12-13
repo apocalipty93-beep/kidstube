@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1797005745,
-  "qIndex": 6,
+  "lastDiscover": 1797120619,
+  "qIndex": 10,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -1579,6 +1579,48 @@
         "🌟 Twinkle Twinkle Star ⭐ Baby Lullaby Song Music | Peaceful Soothing Songs for Kids Bedtime Hours 💤",
         "⭐ Twinkle Twinkle Twinkle Star ⭐ Nursery Lullaby Babies | Relaxing Sleep Music for Kids Sweet Dreams",
         "🌙 Twinkle Twinkle Twinkle Star Lullaby ⭐ Baby Sleep | Peaceful Bedtime Songs for Kids Night Time 😴"
+      ]
+    },
+    "UCd9SVWsoWGWLG_hoqOw5piQ": {
+      "id": "UCd9SVWsoWGWLG_hoqOw5piQ",
+      "title": "Мизяка Дизяка",
+      "lang": "ru",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_m6j0CXd2PHwEB3y3uleIUWaSkuQ_Ib22ux6OXUUgsLg34=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 721000,
+      "handle": "mizyakadizyaka",
+      "samples": [
+        "Лепим буквы русского алфавита из цветного солёного теста. Для детей от 4 лет",
+        "Учимся писать прописными буквами. Прописи для начальной школы. Мультик для детей от 5-6 лет",
+        "Учимся писать цифры с ракетой. Мультик для детей от 4-5 лет"
+      ]
+    },
+    "UCoZD9RKhQiF1X1gXqk51a-Q": {
+      "id": "UCoZD9RKhQiF1X1gXqk51a-Q",
+      "title": "ОК, МАМ! - учимся говорить, развиваем речь",
+      "lang": "ru",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/EqikZlrWE39aN4uVymsEEwlBWcXORNlnbTNkDsmmajOJ1y3BgoEj7P_yJSb_d0_RAsxtPfywCg=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 383000,
+      "handle": "ok_mam",
+      "samples": [
+        "Викторина для самых маленьких. Учимся отвечать НЕТ.",
+        "Понимает ли малыш речь? Викторина: скажи «ДА»!",
+        "Учимся говорить ПЕРВЫЕ СЛОВА 🗣️ Логопедический метод запуска речи для малышей"
+      ]
+    },
+    "UCyOcOF5_RGuxITmrnC2G3vw": {
+      "id": "UCyOcOF5_RGuxITmrnC2G3vw",
+      "title": "Развивашка ТВ",
+      "lang": "ru",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/BchPCFckrpP4vmZR4P5G-kPq2HmBVuZija49C9XuUsSYC7grXOcnKSszJOaVEHyKR9oQr_I=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 14400,
+      "handle": "r_tv_kids",
+      "samples": [
+        "Учим ЦВЕТА и СЧЁТ  🌈 Сортер по размеру: Шарики, Чашечки и Ложки 🔴🟡🟢 Развивающее Видео для Детей",
+        "🎄 Новогодний сортер для малышей: раскладываем фигурки и УЧИМ ЦВЕТА! 🎅 Развивающее видео для детей.",
+        "Спасаем ЁЛОЧКУ от Гринча! 🎄Большой новогодний сборник: ищем игрушки, играем в сортеры и учим цвета."
       ]
     }
   },
