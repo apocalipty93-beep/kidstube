@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1797348806,
-  "qIndex": 3,
+  "lastDiscover": 1797444775,
+  "qIndex": 7,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -226,7 +226,16 @@
     "UCX0WwNwbcN_ou6xcW5Pm5-g": "auto_rejected",
     "UCdl0Rp4iiIS5IMkw2zj59nw": "auto_rejected",
     "UCa0yekkuVKwcPdAIuX0GbFg": "auto_rejected",
-    "UCMSkcaIVbAiyzCfeHw-bLVQ": "auto_rejected"
+    "UCMSkcaIVbAiyzCfeHw-bLVQ": "auto_rejected",
+    "UCKtWpU7qXe9FxBPQwU7_W4g": "auto_rejected",
+    "UCMRi33ExlztqiV99m5Rx6oA": "auto_rejected",
+    "UCe7PxgP_k5TkF_Tg6SVC3rQ": "auto_rejected",
+    "UC0ChllAJM5rDN_oldUnD7Gg": "auto_rejected",
+    "UCzChYuIXgXtLT3gLrCKLDeg": "auto_rejected",
+    "UCznwnTA_SKDNLolMNQbJjPw": "auto_rejected",
+    "UCQjJ6XPFqNc9HfV_o4eVjAw": "auto_rejected",
+    "UCM8F6DpWppdWuiV1LICTWng": "auto_rejected",
+    "UCGwA4GjY4nGMIYvaJiA0EGA": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1655,6 +1664,34 @@
         "Super Soft Bedtime Sleep Music - Lullaby Mozart for Babies Brain Development - Baby Sleep Music",
         "♫♫♫ BABY MOZART LULLABIES ♫♫♫ Baby Sleep Music Brain Development | Best Nursery Rhyme For Newborns",
         "Super Soft Bedtime Sleep Music - Lullaby Mozart for Babies Brain Development - Baby Sleep Music"
+      ]
+    },
+    "UCux0MwsKik3yRYT-Q8oQLdQ": {
+      "id": "UCux0MwsKik3yRYT-Q8oQLdQ",
+      "title": "WildBrain Farm",
+      "lang": "en",
+      "cat": "cartoons",
+      "thumb": "https://yt3.ggpht.com/8mVfqdF2DkElLC3XkFPo9k2FMZpWVTkttgtrdlujemmw3ahSwc7Rs9JxFDuWSmhxfHHsYK_B3TM=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 84100,
+      "handle": "wildbrainfarm",
+      "samples": [
+        "Hatchimals - Tree Rescue Mission! 🌳 | Kids Cartoons | WildBrain Farm",
+        "Selfie Madness! 📸 - Sunny Bunnies | Kids Cartoons | WildBrain Farm",
+        "Crazy Camping Escape! ⛺ - Eena Meena Deeka | Kids Cartoons | WildBrain Farm"
+      ]
+    },
+    "UCrPm13DokZbukQiDkixgBCA": {
+      "id": "UCrPm13DokZbukQiDkixgBCA",
+      "title": "GoGoTunes - Kids song",
+      "lang": "en",
+      "cat": "english",
+      "thumb": "https://yt3.ggpht.com/nxDJE7vn76IBjSR5QeZCw_6HEd_W5eGNpyWE8UQeo6yaR2VmW53oq0v06lPVx532FiXCdL3v6Sk=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 20700,
+      "handle": "gogotunes-kidssong",
+      "samples": [
+        "🔤 ABC Phonics Song | Learn ABC A to Z with a Magical Balloon Adventure! 🎈 | A for Apple",
+        "ABC Phonics Song + Learn ABC A to Z with Fun Beach Animals & Objects | Kids Songs",
+        "🔤 ABC Phonics Song | Learn ABC A to Z with Shape Transformation & Funny Animals | A for Apple"
       ]
     }
   },
