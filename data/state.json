@@ -1,7 +1,7 @@
 {
   "offset": 579252831,
-  "lastDiscover": 1797444775,
-  "qIndex": 7,
+  "lastDiscover": 1797528487,
+  "qIndex": 11,
   "seedIds": {
     "mashabearrussian": "UCRv76wLBC73jiP7LX4C3l8Q",
     "fixiki": "UCs_uv3QyUIQjBoL1Ij5BdlQ",
@@ -235,7 +235,11 @@
     "UCznwnTA_SKDNLolMNQbJjPw": "auto_rejected",
     "UCQjJ6XPFqNc9HfV_o4eVjAw": "auto_rejected",
     "UCM8F6DpWppdWuiV1LICTWng": "auto_rejected",
-    "UCGwA4GjY4nGMIYvaJiA0EGA": "auto_rejected"
+    "UCGwA4GjY4nGMIYvaJiA0EGA": "auto_rejected",
+    "UCQS_hNtpQg0VJStmG12OzBg": "auto_rejected",
+    "UCeifwTqGmxPR0v_z7Tm1BPw": "auto_rejected",
+    "UCFruHuRQ2eOrq9NOyx0K1GA": "auto_rejected",
+    "UCb_5H3YFwkG3vS-HKUTZSpw": "auto_rejected"
   },
   "pending": {
     "UCG2CL6EUjG8TVT1Tpl9nJdg": {
@@ -1692,6 +1696,48 @@
         "🔤 ABC Phonics Song | Learn ABC A to Z with a Magical Balloon Adventure! 🎈 | A for Apple",
         "ABC Phonics Song + Learn ABC A to Z with Fun Beach Animals & Objects | Kids Songs",
         "🔤 ABC Phonics Song | Learn ABC A to Z with Shape Transformation & Funny Animals | A for Apple"
+      ]
+    },
+    "UChGJGhZ9SOOHvBB0Y4DOO_w": {
+      "id": "UChGJGhZ9SOOHvBB0Y4DOO_w",
+      "title": "Ryan's World",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_mIPCAPZ4k1NbKEYcWQ-TbtucaftdvpIaBZRjzOodYoWGA=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 40500000,
+      "handle": "ryansworld",
+      "samples": [
+        "TO ME MY X-MEN 🦸‍♂️",
+        "Don't POP the RED BALLOON! Ultimate Challenge Compilation 1+ Hour",
+        "In This World I'm Stuck in an OBBY! 😲"
+      ]
+    },
+    "UCzIPnUHNXd8ZyHz2PRLIK1A": {
+      "id": "UCzIPnUHNXd8ZyHz2PRLIK1A",
+      "title": "CoComelon на русском — Детские песенки",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/oPrs4JZa2vIO7QkqshMgaovsIpJhNvtzpljEx1L71y6XPI3ob46oigzNEYOR8C2WNUyC8hTzeQ=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 1900000,
+      "handle": "cocomelonrussian",
+      "samples": [
+        "Зимние истории и праздничный пирог всей семьёй ❄️🎂 | Сборник | CoComelon на русском Детские песенки",
+        "Горячая Булочка | CoComelon на русском | Детские песенки",
+        "О нет! Джей-Джей поранился🤕 #травма #cocomelon"
+      ]
+    },
+    "UCPur4A7A4nsqbzgtXuP3JrQ": {
+      "id": "UCPur4A7A4nsqbzgtXuP3JrQ",
+      "title": "LunioVerse",
+      "lang": "en",
+      "cat": "learn",
+      "thumb": "https://yt3.ggpht.com/MtvLc0U7cwwvn0On8BPQTifg3yn91gxE6nAooCgL1rPO0xSyx1xkajehjksNRjVJNdSn5XH52g=s240-c-k-c0x00ffffff-no-rj",
+      "subs": 15200,
+      "handle": "lunioverse",
+      "samples": [
+        "Good Habits vs Bad Habits | Morning Routine for Kids",
+        "3-Day School Trip to the Zoo | Moral Stories for Kids",
+        "Moral Stories for Kids | Who Gets 1st Rank?"
       ]
     }
   },
